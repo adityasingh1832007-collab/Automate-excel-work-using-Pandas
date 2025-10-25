@@ -1,0 +1,4 @@
+question- why do we need to explore data?
+1-understanding the data Set 
+2- identify the problems
+3- plan next steps

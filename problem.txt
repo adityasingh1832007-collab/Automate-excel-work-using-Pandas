@@ -1,0 +1,4 @@
+question- why to analys data or summarize data?
+1- how many colums , rows?
+2- what type of data?
+3-missing data?
